@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZRA PAYE Calculator Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>ZRA PAYE Calculator</h1>
+
+        <div class="input-section">
+            <label for="grossSalary">Monthly Gross Salary (ZMW)</label>
+            <input type="number" id="grossSalary" placeholder="Enter gross salary">
+
+            <label for="allowances">Allowances (ZMW)</label>
+            <input type="number" id="allowances" placeholder="Enter allowances">
+
+            <label for="deductions">Other Deductions (ZMW)</label>
+            <input type="number" id="deductions" placeholder="Enter deductions">
+
+            <div class="buttons">
+                <button id="calculateBtn">Calculate</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+        </div>
+
+        <div class="results-section">
+            <h2>Results</h2>
+            <table>
+                <tr>
+                    <td>Gross Salary:</td>
+                    <td id="grossResult">-</td>
+                </tr>
+                <tr>
+                    <td>PAYE:</td>
+                    <td id="payeResult">-</td>
+                </tr>
+                <tr>
+                    <td>Net Salary:</td>
+                    <td id="netResult">-</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="history-section">
+    <h2>Calculation History</h2>
+    <ul id="historyList">
+        <!-- Past calculations will appear here -->
+    </ul>
+    <button id="clearHistoryBtn">Clear History</button>
+</div>
+<div class="tax-bands-card">
+    <h3>PAYE TAX COMPUTATION BANDS 2026</h3>
+
+    <table class="tax-table">
+        <thead>
+            <tr>
+                <th>Tax Bands</th>
+                <th>Chargeable Income</th>
+                <th>Tax Rate</th>
+                <th>Tax Due</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>First K5,100.00 @</td>
+                <td id="band1Income">0</td>
+                <td>0%</td>
+                <td id="band1Tax">0</td>
+            </tr>
+            <tr>
+                <td>Next K5,100.01 but not exceeding K7,100.00</td>
+                <td id="band2Income">0</td>
+                <td>20%</td>
+                <td id="band2Tax">0</td>
+            </tr>
+            <tr>
+                <td>Next K7,100.01 but not exceeding K9,200.00</td>
+                <td id="band3Income">0</td>
+                <td>30%</td>
+                <td id="band3Tax">0</td>
+            </tr>
+            <tr>
+                <td>K9,200.01 and Above</td>
+                <td id="band4Income">0</td>
+                <td>37%</td>
+                <td id="band4Tax">0</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p class="tax-note">
+        Note: Gross pay shows the tax band category used to calculate your tax
+    </p>
+</div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

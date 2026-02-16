@@ -1,0 +1,219 @@
+/* Reset and general styling remain the same as before */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: url("background.jpg") no-repeat center center fixed;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 10px;
+    min-height: 100vh;
+}
+
+
+
+.calculator-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    max-width: 450px;
+    width: 95%;
+}
+
+h1 {
+    text-align: center;
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+.input-section label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.input-section input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+#calculateBtn {
+    background-color: #1a237e;
+}
+
+#calculateBtn:hover {
+    background-color: #3f51b5;
+}
+
+#resetBtn {
+    background-color: #f44336;
+}
+
+#resetBtn:hover {
+    background-color: #e53935;
+}
+
+.results-section {
+    margin-top: 25px;
+    text-align: left;
+}
+
+.results-section h2 {
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.results-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.results-section td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+#grossResult, #payeResult, #netResult {
+    font-weight: bold;
+    color: #1a237e;
+    text-align: right;
+}
+
+/* Animation */
+.count-up {
+    display: inline-block;
+    transition: all 0.5s ease-out;
+}
+
+/* History Section */
+.history-section {
+    margin-top: 25px;
+}
+
+.history-section h2 {
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+#historyList {
+    list-style-type: none;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 10px;
+    background-color: #fafafa;
+}
+
+#historyList li {
+    padding: 5px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+#historyList li:last-child {
+    border-bottom: none;
+}
+#clearHistoryBtn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    border-radius: 6px;
+    background-color: #ff9800;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#clearHistoryBtn:hover {
+    background-color: #fb8c00;
+}
+
+.calculator-container {
+    background-color: rgba(255, 255, 255, 0.95); /* transparent white */
+    backdrop-filter: blur(5px); /* modern glass effect */
+}
+
+.calculator-container {
+    background-color: rgba(255, 255, 255, 0.95); /* transparent white */
+    backdrop-filter: blur(5px); /* modern glass effect */
+}
+/* Resize main calculator card */
+.calculator-container {
+    max-width: 720px;   /* wider like screenshot */
+}
+
+/* Tax bands card */
+.tax-bands-card {
+    margin-top: 30px;
+    background: #f5f5f5;
+    border-radius: 6px;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.tax-bands-card h3 {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Table styling */
+.tax-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tax-table th,
+.tax-table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+.tax-table th {
+    background-color: #eaeaea;
+    font-weight: bold;
+}
+
+/* Note text */
+.tax-note {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #333;
+}
+
+
